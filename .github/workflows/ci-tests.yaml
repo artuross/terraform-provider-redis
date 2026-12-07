@@ -25,8 +25,8 @@ jobs:
       # renovate: datasource=docker versioning=regex:^(?<compatibility>(?<major>\d+)\.(?<minor>\d+))\.(?<patch>\d+)-alpine(?<build>\d+)\.(?<revision>\d+)$
       IMAGES: |
         redis:7.0.15-alpine3.20@sha256:c9d92d840fd011c908f040592857c724ae6d877f2aba5c40ad963276507386b2
-        redis:7.2.17-alpine3.21@sha256:2c933526722b4126a61d5c170f766dc159adf97682f0b1cbbc27b1666ba96d84
-        redis:7.4.12-alpine3.21@sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f
+        redis:7.2.17-alpine3.22@sha256:2f66de68111e64c3927859f158f8e666066dae2b97d9f82770a6f37a5aa1c335
+        redis:7.4.12-alpine3.22@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
         redis:8.0.6-alpine3.21@sha256:5f61955be8ab2ccee9372b84ae4d4da2e2b156f87281e3f218544055e7ee04d4
         redis:8.2.11-alpine3.22@sha256:489a769e0a54dc245896132a15c72d2bc7296719954da99398f43a3877e5f8eb
         redis:8.4.8-alpine3.22@sha256:3e393dc9c57e628ebd5e0fc0bc4524f83632b6b873503d619e856af9322d4ef7
