@@ -28,16 +28,16 @@ jobs:
         redis:7.2.17-alpine3.22@sha256:2f66de68111e64c3927859f158f8e666066dae2b97d9f82770a6f37a5aa1c335
         redis:7.4.12-alpine3.22@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
         redis:8.0.6-alpine3.21@sha256:5f61955be8ab2ccee9372b84ae4d4da2e2b156f87281e3f218544055e7ee04d4
-        redis:8.2.11-alpine3.22@sha256:489a769e0a54dc245896132a15c72d2bc7296719954da99398f43a3877e5f8eb
-        redis:8.4.8-alpine3.22@sha256:3e393dc9c57e628ebd5e0fc0bc4524f83632b6b873503d619e856af9322d4ef7
-        redis:8.6.8-alpine3.23@sha256:f4ed7d6732f9a5dcc6b64e2b347860b9f329334bfd4839a672f78cd981a8bba6
-        redis:8.8.4-alpine3.23@sha256:ab669f1420eaa05360a417b24f3bd210c9272e2c79a4bb35d3e50b4bfd50dbee
-        redis:8.10.3-alpine3.23@sha256:21090af93f8324db2f0f0f4f38a7c60369d47d917e000c3423d89d2ae2883537
-        valkey/valkey:7.2.15-alpine3.24@sha256:f8c1a646f4b31ae4dc3980ff06723a20b533ea1123b9796d450d78ed53ad6d3e
-        valkey/valkey:8.0.12-alpine3.24@sha256:19f0b3d350f5e6de618086d79ecdc9c474ab159bebb16ed95a92e4211562fee5
-        valkey/valkey:8.1.11-alpine3.24@sha256:2602ace2be6569bc2bbb06f873776516ab9089821525be34f4305c67eb9db02a
-        valkey/valkey:9.0.7-alpine3.24@sha256:2d04268dfa26ab31cfa3fdc538866e76438b2d00e41db41b8cb86d780ac5a416
-        valkey/valkey:9.1.3-alpine3.24@sha256:bf09d58e96d6b4524a15396b65b242bbe18beebbcc15a04d8ee75ddac62fae0b
+        redis:8.2.12-alpine3.22@sha256:5e9ef054b1f251c142f0a53df4e3dba564aa7add60039bade65cf7e53cb8faa0
+        redis:8.4.9-alpine3.22@sha256:c64b96d6536e15e0ab770ad32fd52e8022ba87cd2c3bcc97c031e50a75176ad3
+        redis:8.6.9-alpine3.23@sha256:3e3576123ca0856a7060fae01421178e45f9965ebff00b012a934b2f34995e00
+        redis:8.8.5-alpine3.23@sha256:32fb980644407920ae4a8879ae4a92146b118f8efe9f512647f6700bfca01ca4
+        redis:8.10.4-alpine3.23@sha256:8685dec4bd1a1a8957f9dd07e9b61221c5b6fcf3d338e734838a71a1e522bb24
+        valkey/valkey:7.2.16-alpine3.24@sha256:d90ff9213eb31a08fc2de2dcb335def0655236e9ec4670460d1d695e2307ca15
+        valkey/valkey:8.0.13-alpine3.24@sha256:b23de67413bb65ba0f5b8305b4da0826150c5812dfa37af293524396dfd6c8fa
+        valkey/valkey:8.1.12-alpine3.24@sha256:c3b7a10e8080c9de0c61791a78c791b293fa440e791d7b67bcd2be968f3446a7
+        valkey/valkey:9.0.8-alpine3.24@sha256:872ac731782f040b1ce95c35b67e48bdcaaee7f229a314378e3124877940803a
+        valkey/valkey:9.1.4-alpine3.24@sha256:b5ad35cc4be7a7a7188cbcc76dbd319dfa1b1d65b7bca00dbf67b1b6ca31aeff
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
